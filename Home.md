@@ -7,8 +7,11 @@ Well friend, look no more!
 Here, we have everything you need to kick off any COM Excel <--> C# Project!
 
 This repo has:
+
 :angel: A COM Facing Interface
+
 :godmode: A -kindof- Visitor Pattern
+
 :+1: Really Poor Comments
 
 
