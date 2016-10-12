@@ -18,6 +18,7 @@ This repo has:
 Throw us a comment.
 Put up an issue.
 Lets make this the go-to of everything that can go right (or wrong) with COM. especially all of those fun VBA errors.
-![Error 429: The 'Something Happened' of the COM World](http://prntscr.com/9yoz0z)
+
+[Error 429: The 'Something Happened' of the COM World](http://prntscr.com/9yoz0z)
 
 Happy COM crafting!
