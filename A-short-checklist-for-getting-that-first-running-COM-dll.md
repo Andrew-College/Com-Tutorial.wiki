@@ -13,6 +13,5 @@ You can find the version of Excel by going to **File => Account => About (Excel)
 - [ ] **What functionality do you intend to exploit in Excel?**
 This is more of a 'Project fit' decision, or what bit of the project should be doing what.
 In my initial spec, I had in mind a VB => C# function that took in three cells; two input cells and one output cells.
-
 The input cells would populate a list that would bet sent to the output cell.
 This was not a good Excel project as Excel functions should never modify state outside of the cell they are defined in. I'll admit this is more of a 'common sense' problem, but then, I'm not a smart man :}
